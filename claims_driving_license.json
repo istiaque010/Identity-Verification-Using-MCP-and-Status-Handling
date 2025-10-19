@@ -1,0 +1,21 @@
+{
+  "idType": "DrivingLicense",
+  "licenseNumber": "DL-BD-2041-112233",
+  "fullName": "Raihana Haque",
+  "dateOfBirth": "1975-04-10",
+  "bloodGroup": "O+",
+  "address": {
+    "street": "Banshgari Union",
+    "city": "Bhairab",
+    "district": "Kishoreganj",
+    "country": "Bangladesh"
+  },
+  "classOfVehicle": ["Motorcar", "Motorcycle"],
+  "issueDate": "2015-08-20",
+  "expiryDate": "2035-08-19",
+  "issuingAuthority": "Bangladesh Road Transport Authority (BRTA)",
+  "licenseType": "Smart Card",
+  "facePhotoHash": "df6b7e2a88e2cb9a90123456789abcdef",
+  "qrCodeHash": "fa2f4e8d12b75c345f5fba19a6e2a98f",
+  "digitalSignatureAlgorithm": "Falcon-512"
+}

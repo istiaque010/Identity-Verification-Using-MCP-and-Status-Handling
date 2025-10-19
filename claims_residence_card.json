@@ -1,0 +1,26 @@
+{
+  "idType": "ResidenceCard",
+  "cardNumber": "RC-2025-781045",
+  "fullName": "Raihana Haque",
+  "dateOfBirth": "1975-04-10",
+  "gender": "Female",
+  "nationality": "Bangladesh",
+  "residenceStatus": "Permanent Resident",
+  "residenceStartDate": "2010-04-15",
+  "residenceExpiryDate": "2030-04-14",
+  "address": {
+    "street": "3-2-15, Tennoji",
+    "city": "Osaka",
+    "postalCode": "543-0052",
+    "country": "Japan"
+  },
+  "occupation": "Principal",
+  "organization": "Banshgari-1 Govt. Primary School",
+  "passportLinked": "BNG19750410HAQUE",
+  "fingerprintHash": "a8f5f167f44f4964e6c998dee827110c",
+  "facePhotoHash": "2c9f5ff1b22a3f6b7f7e2a88e2cb9a90",
+  "issueDate": "2022-01-20",
+  "expiryDate": "2030-01-19",
+  "issuerAuthority": "Immigration Services Agency of Japan",
+  "digitalSignatureAlgorithm": "Falcon-512"
+}

@@ -1,0 +1,14 @@
+{
+  "idType": "Passport",
+  "passportNumber": "BP0987453",
+  "fullName": "Raihana Haque",
+  "nationality": "Bangladesh",
+  "dateOfBirth": "1975-04-10",
+  "placeOfBirth": "Bhairab, Bangladesh",
+  "dateOfIssue": "2020-02-10",
+  "dateOfExpiry": "2030-02-09",
+  "issuingAuthority": "Department of Immigration and Passports, Bangladesh",
+  "machineReadableZone": "P<BGDHaque<<Raihana<<<<<<<<<<<<<<<<<<<",
+  "facePhotoHash": "a3e12d4fcd55e2b312c43f2a5b12eab4",
+  "digitalSignatureAlgorithm": "Falcon-512"
+}
